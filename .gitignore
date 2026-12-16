@@ -1,0 +1,14 @@
+# .NET
+bin/
+obj/
+*.user
+.vs/
+.idea/
+.vscode/
+
+# Hemliga inställningar
+appsettings.Development.json
+.env
+
+# Mac
+.DS_Store
